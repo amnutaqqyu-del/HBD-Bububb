@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bububb ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ffe0ec,#fff1f6,#ffc3da);
+  color: #a83265;
+  min-height: 100vh;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+#opening {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: linear-gradient(145deg,#ffd5e5,#fff0f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: opacity 1s, visibility 1s;
+}
+
+#opening.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.envelope {
+  max-width: 420px;
+  width: 100%;
+  background: white;
+  border-radius: 25px;
+  padding: 40px 25px;
+  box-shadow: 0 15px 45px #d875a550;
+}
+
+.envelope-icon {
+  font-size: 85px;
+  animation: bounce 2s infinite;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: #d63384;
+}
+
+h1.script {
+  font-size: clamp(48px,10vw,76px);
+  font-weight: normal;
+}
+
+h2 {
+  margin: 15px 0;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 680px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.hero {
+  padding: 30px 0;
+  animation: appear 1.5s;
+}
+
+.small {
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #c05a87;
+}
+
+.name {
+  font-size: 30px;
+  margin: 15px 0;
+  color: #d63384;
+  font-weight: 600;
+}
+
+.cake {
+  font-size: 105px;
+  margin: 25px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(25px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.card {
+  background: rgba(255,255,255,.78);
+  border: 1px solid white;
+  border-radius: 25px;
+  padding: 28px 23px;
+  margin: 25px 0;
+  box-shadow: 0 10px 30px #c95c871c;
+}
+
+button {
+  border: none;
+  padding: 13px 23px;
+  margin: 8px 5px;
+  border-radius: 30px;
+  background: linear-gradient(120deg,#ff72a8,#df367e);
+  color: white;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #df6c9a55;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+}
+
+#letter, #surprise {
+  display: none;
+  animation: appear 1s;
+}
+
+#letter {
+  text-align: left;
+}
+
+#letter h2, #surprise h2 {
+  text-align: center;
+}
+
+#letter p {
+  margin: 14px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #ed9bbd;
+  margin: 20px 0;
+}
+
+.signature {
+  text-align: right;
+  font-size: 38px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  z-index: 5;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  padding: 30px 10px;
+  font-size: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN PEMBUKA -->
+<div id="opening">
+  <div class="envelope">
+    <div class="envelope-icon">💌</div>
+
+    <h1 class="script">For Bububb</h1>
+
+    <p>
+      Ada sebuah hadiah kecil dari seseorang
+      yang ingin membuat harimu lebih indah.
+    </p>
+
+    <br>
+
+    <button onclick="openWebsite()">
+      Buka hadiahmu ❤️
+    </button>
+  </div>
+</div>
+
+<!-- HALAMAN UTAMA -->
+<main class="container">
+
+  <section class="hero">
+
+    <div class="small">
+      A SPECIAL DAY FOR SOMEONE SPECIAL
+    </div>
+
+    <h1 class="script">Happy Birthday!</h1>
+
+    <h2>My Favorite Person 💗</h2>
+
+    <div class="name">
+      Putri Neela Azkiyaa
+    </div>
+
+    <p>
+      Hari ini adalah hari spesial untuk
+      perempuan yang sangat berarti bagiku .
+    </p>
+
+    <div class="cake" id="cake">🎂</div>
+
+    <h2>Happy Birthday, Bububb! 🥳</h2>
+
+    <p>
+      Semoga semua impianmu menjadi kenyataan.
+      Tetap tersenyum dan bahagia, ya!
+    </p>
+
+    <button onclick="blowCandle()">
+      🕯️ Tiup Lilinnya
+    </button>
+
+    <button onclick="toggleLetter()">
+      💌 Surat dari Amnu
+    </button>
+
+  </section>
+
+  <!-- SURAT CINTA -->
+  <section class="card" id="letter">
+
+    <h2>To My Beloved Bububb ❤️</h2>
+
+    <hr>
+
+    <p>Happy birthday, Bububb sayanggg! 🥹💗</p>
+
+    <p>
+      Selamat bertambah usia untuk perempuan
+      paling spesial yang pernah hadir dalam
+      kehidupanku.
+    </p>
+
+    <p>
+      Terima kasih karena sudah hadir dan
+      menjadi bagian dari cerita hidupku.
+      Terima kasih sudah memberikan warna,
+      kebahagiaan, dan banyak cerita indah.
+    </p>
+
+    <p>
+      Di umur yang baru ini, Aku berharap
+      semua doa dan keinginanmu satu per satu
+      bisa menjadi kenyataan. Semoga kamu
+      selalu sehat, bahagia, dimudahkan semua
+      urusannya, dan selalu dikelilingi
+      orang-orang baik.
+    </p>
+
+    <p>
+      Maaf kalau Aku belum menjadi seseorang
+      yang sempurna. Aku masih banyak belajar,
+      tapi Aku akan selalu berusaha
+      menjadi lebih baik.
+    </p>
+
+    <p>
+      Jangan pernah merasa kurang berharga,
+      karena buatku kamu adalah seseorang
+      yang sangat berharga.
+    </p>
+
+    <p>
+      Tetap jadi Bububb yang Aku kenal.
+      Jangan pernah kehilangan senyuman
+      manismu, ya!
+    </p>
+
+    <p>
+      I hope all the happiness in this world
+      finds its way to you.
+      I love you more than words can explain.
+    </p>
+
+    <hr>
+
+    <div class="signature script">
+      With Love, Amnu ❤️
+    </div>
+
+  </section>
+
+  <!-- KEJUTAN RAHASIA -->
+  <section class="card">
+
+    <h2>✨ One More Surprise</h2>
+
+    <p>
+      Masih ada satu pesan kecil yang
+      ingin Amnu sampaikan.
+    </p>
+
+    <button onclick="surprise()">
+      Klik kejutan rahasia 💝
+    </button>
+
+    <div id="surprise">
+
+      <div style="font-size:65px;margin:20px;">
+        💖
+      </div>
+
+      <h1 class="script">
+        I Love You!
+      </h1>
+
+      <p>
+        Dari sekian banyak orang di dunia,
+        Aku bersyukur bisa mengenal Bububb.
+      </p>
+
+      <p>
+        You are my favorite notification,
+        my favorite smile, and my favorite person.
+      </p>
+
+      <h2>Forever My Bububb! 💗</h2>
+
+    </div>
+
+  </section>
+
+  <footer>
+    Made with endless love ❤️
+    <br>
+    A little birthday surprise from Amnu.
+    <br><br>
+    © 2026 | Our Little Love Story
+  </footer>
+
+</main>
+
+<script>
+
+function openWebsite() {
+  document.getElementById("opening").classList.add("hide");
+  createHearts(30);
+}
+
+function createHearts(amount) {
+  const emojis = ["❤️","💕","💗","💖","🌸","💘"];
+
+  for(let i=0; i<amount; i++) {
+    const h = document.createElement("div");
+
+    h.className = "heart";
+    h.innerHTML = emojis[
+      Math.floor(Math.random()*emojis.length)
+    ];
+
+    h.style.left = Math.random()*100+"vw";
+    h.style.fontSize = (16+Math.random()*24)+"px";
+    h.style.animationDuration = (3+Math.random()*4)+"s";
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>h.remove(),7500);
+  }
+}
+
+function blowCandle() {
+  document.getElementById("cake").innerHTML = "🎂💨";
+
+  alert(
+    "YAYYYY! Selamat ulang tahun Bububb! 🥳❤️"+
+    "\nSemoga semua harapanmu terwujud!"
+  );
+
+  createHearts(50);
+}
+
+function toggleLetter() {
+  const letter = document.getElementById("letter");
+
+  letter.style.display =
+    letter.style.display === "block" ? "none" : "block";
+
+  if(letter.style.display === "block") {
+    createHearts(25);
+
+    setTimeout(()=>{
+      letter.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+      });
+    },100);
+  }
+}
+
+function surprise() {
+  const box = document.getElementById("surprise");
+
+  box.style.display = "block";
+
+  createHearts(50);
+
+  box.scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
+
+// Hati kecil yang muncul otomatis
+setInterval(()=>{
+  createHearts(1);
+},1000);
+
+</script>
+
+</body>
+</html>
+
